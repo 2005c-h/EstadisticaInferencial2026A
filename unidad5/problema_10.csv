@@ -1,1 +1,10 @@
-
+inspector,escala,proveedor,gramos
+I1,E1,A,16
+I1,E2,B,10
+I1,E3,C,11
+I2,E1,B,15
+I2,E2,C,9
+I2,E3,A,14
+I3,E1,C,13
+I3,E2,A,11
+I3,E3,B,13
